@@ -1,0 +1,163 @@
+#EXTM3U
+# Selección ampliada el 26 de diciembre de 2026 (hora Ecuador).
+# 79 emisiones: 49 de la revisión inicial y 30 de la ampliación; manifiestos HLS en avance y HTTP 200 HEAD de segmento.
+# Comprobación técnica sin reproducir audio/video; disponibilidad geográfica y programación variables.
+# No contiene retransmisiones de cable de pago de origen no autorizado.
+#EXTINF:-1 tvg-name="Majestad TV" tvg-logo="https://i.imgur.com/d1GWRnm.png" group-title="01 Santo Domingo",Majestad TV
+https://revo2.discovr.now/majestadtv.m3u8
+#EXTINF:-1 tvg-name="Ecuavisa Guayaquil" tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="02 Ecuador",Ecuavisa Guayaquil
+https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
+#EXTINF:-1 tvg-name="RTS" tvg-logo="https://i.imgur.com/PML8cJA.png" group-title="02 Ecuador",RTS
+https://ddycmnicl95kp.cloudfront.net/live/8v2lejdra382/master.m3u8
+#EXTINF:-1 tvg-name="Ecuador TV" tvg-logo="https://pbs.twimg.com/profile_images/1962545090485784576/uXP9DhVk_200x200.jpg" group-title="02 Ecuador",Ecuador TV
+https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
+#EXTINF:-1 tvg-name="Oromar TV" tvg-logo="https://graph.facebook.com/oromartv/picture?width=200&height=200" group-title="02 Ecuador",Oromar TV
+https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
+#EXTINF:-1 tvg-name="Ecotel TV" tvg-logo="https://i.imgur.com/pVlZUSV.png" group-title="02 Ecuador",Ecotel TV
+https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+#EXTINF:-1 tvg-name="Educa TV" tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="02 Ecuador",Educa TV
+https://avm.ecuamedia.net/educatv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Legislativa" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="02 Ecuador",TV Legislativa
+https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
+#EXTINF:-1 tvg-name="UTV (Ecuador)" tvg-logo="https://i.imgur.com/KcdrOFh.jpg" group-title="02 Ecuador",UTV (Ecuador)
+https://streaming.utn.edu.ec/hls/canal1.m3u8
+#EXTINF:-1 tvg-name="Oromar TV+" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="02 Ecuador",Oromar TV+
+https://stream.oromar.tv/hls/camriva/index.m3u8
+#EXTINF:-1 tvg-name="Asomavisión" tvg-logo="https://i.imgur.com/VqwyCV1.png" group-title="02 Ecuador",Asomavisión
+https://asomatv.cloud-ip.cc/livestream/stream.m3u8
+#EXTINF:-1 tvg-name="Ciracu TV" tvg-logo="https://i.imgur.com/mkf2TJ6.png" group-title="02 Ecuador",Ciracu TV
+https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
+#EXTINF:-1 tvg-name="Hechos Ecuador" tvg-logo="https://i.imgur.com/koMQZNX.png" group-title="02 Ecuador",Hechos Ecuador
+https://online.hechosecuador.com:5443/WebRTCApp/streams/hechosecuador.m3u8
+#EXTINF:-1 tvg-name="TV Color Canal 36" tvg-logo="https://i.imgur.com/QJW6khK.jpg" group-title="02 Ecuador",TV Color Canal 36
+https://video.compuwebecuador.com:3067/live/tvcolorlive.m3u8
+#EXTINF:-1 tvg-name="Canal 6 Multimedios México" tvg-logo="https://graph.facebook.com/multimediostv/picture?width=200&height=200" group-title="03 Latinoamérica",Canal 6 Multimedios México
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+#EXTINF:-1 tvg-name="Quiero TV México" tvg-logo="https://graph.facebook.com/quierotvGDL/picture?width=200&height=200" group-title="03 Latinoamérica",Quiero TV México
+https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
+#EXTINF:-1 tvg-name="Señal Colombia" tvg-logo="https://graph.facebook.com/senalcolombiapaginaoficial/picture?width=200&height=200" group-title="03 Latinoamérica",Señal Colombia
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Telepacífico Colombia" tvg-logo="https://graph.facebook.com/TelepacificoTV/picture?width=200&height=200" group-title="03 Latinoamérica",Telepacífico Colombia
+https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
+#EXTINF:-1 tvg-name="Latina Perú" tvg-logo="https://graph.facebook.com/Latina.pe/picture?width=200&height=200" group-title="03 Latinoamérica",Latina Perú
+https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Cosmos TV Perú" tvg-logo="https://pbs.twimg.com/profile_images/1904206504753811457/66CbqvH1_200x200.jpg" group-title="03 Latinoamérica",Cosmos TV Perú
+https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
+#EXTINF:-1 tvg-name="Canal 6 Honduras" tvg-logo="https://graph.facebook.com/canal6hn/picture?width=200&height=200" group-title="03 Latinoamérica",Canal 6 Honduras
+https://video.dataserv.cc:3910/live/canal6honduraslive.m3u8
+#EXTINF:-1 tvg-name="Canal 11 Honduras" tvg-logo="https://graph.facebook.com/canal11hn/picture?width=200&height=200" group-title="03 Latinoamérica",Canal 11 Honduras
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="WTV Nicaragua" tvg-logo="https://graph.facebook.com/WTVNicaraguacanal20/picture?width=200&height=200" group-title="03 Latinoamérica",WTV Nicaragua
+https://cloudvideo.servers10.com:8081/8130/index.m3u8
+#EXTINF:-1 tvg-name="América TeVe (EE. UU.)" tvg-logo="https://pbs.twimg.com/profile_images/2067373416173260801/9cUCY5wX_200x200.jpg" group-title="03 Latinoamérica",América TeVe (EE. UU.)
+https://live.gideo.video/americateve2/master.m3u8
+#EXTINF:-1 tvg-name="Estrella TV (EE. UU.)" tvg-logo="https://graph.facebook.com/EstrellaTVNetwork/picture?width=200&height=200" group-title="03 Latinoamérica",Estrella TV (EE. UU.)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8
+#EXTINF:-1 tvg-name="TeleOnce (Puerto Rico)" tvg-logo="https://i.imgur.com/Crt3P4N.png" group-title="03 Latinoamérica",TeleOnce (Puerto Rico)
+https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Paraguay TV" tvg-logo="https://i.imgur.com/TWnTZ3c.png" group-title="03 Latinoamérica",Paraguay TV
+https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1 tvg-name="T13 En Vivo (Chile)" tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="03 Latinoamérica",T13 En Vivo (Chile)
+https://redirector.dps.live/hls/t13/playlist.m3u8
+#EXTINF:-1 tvg-name="El Trece (Argentina)" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="03 Latinoamérica",El Trece (Argentina)
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-name="Agricultura TV (Chile)" tvg-logo="https://i.imgur.com/sxrYc3Q.png" group-title="03 Latinoamérica",Agricultura TV (Chile)
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Pública Fueguina (Argentina)" tvg-logo="https://i.imgur.com/4dUvFqa.png" group-title="03 Latinoamérica",TV Pública Fueguina (Argentina)
+https://nd106.republicaservers.com/hls/c8094/index.m3u8
+#EXTINF:-1 tvg-name="NET TV (Argentina)" group-title="03 Latinoamérica",NET TV (Argentina)
+https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream2/chunks.m3u8
+#EXTINF:-1 tvg-name="Runtime Español" tvg-logo="https://i.imgur.com/OMQq19N.png" group-title="04 Cine y entretenimiento",Runtime Español
+https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+#EXTINF:-1 tvg-name="Cine Friki (España)" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="04 Cine y entretenimiento",Cine Friki (España)
+https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
+#EXTINF:-1 tvg-name="Cine Western (España)" tvg-logo="https://i.imgur.com/2UROzSc.png" group-title="04 Cine y entretenimiento",Cine Western (España)
+https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
+#EXTINF:-1 tvg-name="BOM Cine" tvg-id="BOM.TV" tvg-logo="https://pbs.twimg.com/profile_images/2132459019826601984/PFGgrKY6_200x200.png" group-title="04 Cine y entretenimiento",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 tvg-name="Squirrel" tvg-id="Squirrel.TV" tvg-logo="https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg" group-title="04 Cine y entretenimiento",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 tvg-name="Squirrel 2" tvg-id="Squirrel2.TV" tvg-logo="https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg" group-title="04 Cine y entretenimiento",Squirrel 2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+#EXTINF:-1 tvg-name="AMC en Español (EE. UU.)" tvg-logo="https://i.imgur.com/L1h6W5Q.png" group-title="04 Cine y entretenimiento",AMC en Español (EE. UU.)
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="CINDIE TV" tvg-logo="https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png" group-title="04 Cine y entretenimiento",CINDIE TV
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 tvg-name="MyTime Movie Network (México)" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="04 Cine y entretenimiento",MyTime Movie Network (México)
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="MyTime Movie Network (España)" tvg-logo="https://i.imgur.com/pw4NZK1.png" group-title="04 Cine y entretenimiento",MyTime Movie Network (España)
+https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="EnerGeek Retro" tvg-id="EnergeekRetro.TV" tvg-logo="https://pbs.twimg.com/profile_images/2088558300111556608/CrCydAjp_200x200.jpg" group-title="05 Animación",EnerGeek Retro
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=TDTCh4nnelsES
+#EXTINF:-1 tvg-name="EnerGeek Fan" tvg-id="EnergeekFan.TV" tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" group-title="05 Animación",EnerGeek Fan
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
+#EXTINF:-1 tvg-name="Infantil (Canal Extremadura)" tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="05 Animación",Infantil (Canal Extremadura)
+https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
+#EXTINF:-1 tvg-name="Canal Once México" tvg-logo="https://graph.facebook.com/CANALONCETV/picture?width=200&height=200" group-title="06 Cultura, viajes y documentales",Canal Once México
+https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
+#EXTINF:-1 tvg-name="México Travel Channel" tvg-logo="https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200" group-title="06 Cultura, viajes y documentales",México Travel Channel
+https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
+#EXTINF:-1 tvg-name="Cultura 24 (Perú)" tvg-logo="https://i.imgur.com/h0LxXsx.png" group-title="06 Cultura, viajes y documentales",Cultura 24 (Perú)
+https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
+#EXTINF:-1 tvg-name="Turistik TV" tvg-logo="https://i.imgur.com/g9j0ze8.png" group-title="06 Cultura, viajes y documentales",Turistik TV
+https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8
+#EXTINF:-1 tvg-name="Chile Channel" tvg-logo="https://i.imgur.com/F1it6fh.png" group-title="06 Cultura, viajes y documentales",Chile Channel
+https://v2.tustreaming.cl/chilechannel/index.m3u8
+#EXTINF:-1 tvg-name="Costa Rica Channel" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="06 Cultura, viajes y documentales",Costa Rica Channel
+https://video0.rogohosting.com:19360/8006/8006.m3u8
+#EXTINF:-1 tvg-name="Turismo RDTV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg" group-title="06 Cultura, viajes y documentales",Turismo RDTV
+https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
+#EXTINF:-1 tvg-name="China en Vivo" tvg-logo="https://i.imgur.com/xN3thUv.png" group-title="06 Cultura, viajes y documentales",China en Vivo
+https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
+#EXTINF:-1 tvg-name="AlternaTV" tvg-logo="https://tv.alterna.ar/alternatv.png" group-title="06 Cultura, viajes y documentales",AlternaTV
+https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-name="Ecovision" tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="06 Cultura, viajes y documentales",Ecovision
+https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
+#EXTINF:-1 tvg-name="ADN Noticias México" tvg-id="ADN40.TV" tvg-logo="https://pbs.twimg.com/profile_images/1968512728059850752/KUWD445m_200x200.jpg" group-title="07 Noticias internacionales",ADN Noticias México
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+#EXTINF:-1 tvg-name="Exitosa Noticias Perú" tvg-logo="https://graph.facebook.com/Exitosanoticias/picture?width=200&height=200" group-title="07 Noticias internacionales",Exitosa Noticias Perú
+https://luna-4-video.mediaserver.digital/exitosatv_233b-4b49-a726-5a451262/index.m3u8
+#EXTINF:-1 tvg-name="TeleSUR Venezuela" tvg-id="TeleSUR.TV" tvg-logo="https://graph.facebook.com/teleSUR/picture?width=200&height=200" group-title="07 Noticias internacionales",TeleSUR Venezuela
+https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+#EXTINF:-1 tvg-name="Globovisión Venezuela" tvg-logo="https://graph.facebook.com/globovision/picture?width=200&height=200" group-title="07 Noticias internacionales",Globovisión Venezuela
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
+#EXTINF:-1 tvg-name="TeleDiario Costa Rica" tvg-logo="https://graph.facebook.com/MultimediosCR/picture?width=200&height=200" group-title="07 Noticias internacionales",TeleDiario Costa Rica
+https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
+#EXTINF:-1 tvg-name="DW Español" tvg-id="DW.TV" tvg-logo="https://graph.facebook.com/dw.espanol/picture?width=200&height=200" group-title="07 Noticias internacionales",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:-1 tvg-name="France 24 Español" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="07 Noticias internacionales",France 24 Español
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-name="Canal 24 Horas (España)" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="07 Noticias internacionales",Canal 24 Horas (España)
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-name="Estrella News (EE. UU.)" tvg-logo="https://i.imgur.com/HRrkhLq.png" group-title="07 Noticias internacionales",Estrella News (EE. UU.)
+https://estrella-news-oando.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Déjate de Historias TV" tvg-id="Dejate.TV" tvg-logo="https://graph.facebook.com/DejateDeHistoriasTV/picture?width=200&height=200" group-title="08 Variedades y espectáculos",Déjate de Historias TV
+https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
+#EXTINF:-1 tvg-name="Semos asina (Canal Extremadura)" tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="08 Variedades y espectáculos",Semos asina (Canal Extremadura)
+https://cdn-canalextremadura.watchity.net/fast3/master.m3u8
+#EXTINF:-1 tvg-name="13 Realities (Chile)" tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="08 Variedades y espectáculos",13 Realities (Chile)
+https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
+#EXTINF:-1 tvg-name="13 Humor (Chile)" tvg-logo="https://i.imgur.com/KvMuTzN.png" group-title="08 Variedades y espectáculos",13 Humor (Chile)
+https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8
+#EXTINF:-1 tvg-name="Azteca Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="08 Variedades y espectáculos",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 tvg-name="TVN3 (Chile)" tvg-logo="https://i.imgur.com/9LEiQPJ.png" group-title="08 Variedades y espectáculos",TVN3 (Chile)
+https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
+#EXTINF:-1 tvg-name="Andalucía Cocina" tvg-logo="https://yt3.googleusercontent.com/ytc/APkrFKb6DZpbxOMbN_VANCdenLck4ceg7gxMk5tnkjmM=s200" group-title="09 Hogar, moda y cocina",Andalucía Cocina
+https://cloud.fastchannel.es/mic/manifiest/hls/acocina/acocina.m3u8
+#EXTINF:-1 tvg-name="Wapp TV (Chile)" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" group-title="09 Hogar, moda y cocina",Wapp TV (Chile)
+https://stream.wapptv.cl/video/index.m3u8
+#EXTINF:-1 tvg-name="Real Madrid TV" tvg-id="RMTV.TV" tvg-logo="https://graph.facebook.com/RealMadrid/picture?width=200&height=200" group-title="10 Deportes y motor",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-name="Horse TV" tvg-id="Horse.TV" tvg-logo="https://graph.facebook.com/horsetvES/picture?width=200&height=200" group-title="10 Deportes y motor",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-name="Nautical Channel" tvg-id="Nautical_Channel.TV" tvg-logo="https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200" group-title="10 Deportes y motor",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
+#EXTINF:-1 tvg-name="Canal Sur Andalucía" tvg-id="CanalSurA.TV" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="11 Televisión de España",Canal Sur Andalucía
+https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8
+#EXTINF:-1 tvg-name="TV Canaria (RTVC)" tvg-id="Canarias.TV" tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="11 Televisión de España",TV Canaria (RTVC)
+https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8
+#EXTINF:-1 tvg-name="Canal Extremadura" tvg-id="Extremadura.TV" tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" group-title="11 Televisión de España",Canal Extremadura
+https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
+#EXTINF:-1 tvg-name="La 1 (España)" tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="11 Televisión de España",La 1 (España)
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
